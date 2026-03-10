@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/login/page": "app/login/page.js",
+  "/dashboard/roles/page": "app/dashboard/roles/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/api/login/route": "app/api/login/route.js",
+  "/api/modules/route": "app/api/modules/route.js",
+  "/api/roles/route": "app/api/roles/route.js",
+  "/api/roles/permissions/route": "app/api/roles/permissions/route.js"
+}
